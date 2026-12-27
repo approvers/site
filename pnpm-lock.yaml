@@ -311,7 +311,7 @@ importers:
         version: 8.73.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       '@vitejs/plugin-react':
         specifier: ^6.0.0
-        version: 6.3.1(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))
+        version: 6.4.0(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))
       '@vitest/browser-playwright':
         specifier: ^5.0.0
         version: 5.1.2(playwright@1.56.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))(vitest@5.1.2)
@@ -1793,6 +1793,9 @@ packages:
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
+  '@rolldown/pluginutils@1.1.2':
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
+
   '@shikijs/core@4.6.1':
     resolution: {integrity: sha512-uYEPnOiM5pR40dS6J1GpG3iL36M3VW884FTArGwI9rDqo9rYcEVyHhNHxiXVh/z0K3kcUC/m3cBVlQtzGCO/Ig==}
     engines: {node: '>=20'}
@@ -2065,13 +2068,13 @@ packages:
   '@ungap/structured-clone@1.4.0':
     resolution: {integrity: sha512-1mEZtMKPM09vDmQt5y7YvmN2+DFTP7Tg0EWXdic8/C6VRnpb33e4ghisCIE3WZjsE2N8mf+QV1Zqh7ZFYLWInQ==}
 
-  '@vitejs/plugin-react@6.3.1':
-    resolution: {integrity: sha512-kYc/mQZ8hnpFXNJXdrbm6kUbLya+V+Q5o3V2j06tR+4lVSyY9Pgx0eBw+eYTVseNUiMY2hr/3PM/EHVOYNKuHw==}
+  '@vitejs/plugin-react@6.4.0':
+    resolution: {integrity: sha512-U2On1kEbvl6L9okr8m5FMTwYmw/FWRStnoiDDJ0LrQFX7MlwliwaauD8xlBwCRGc+GcqqNdymcKd0fdDpAnbfw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@rolldown/plugin-babel': ^0.1.7 || ^0.2.0 || ^0.3.0
       babel-plugin-react-compiler: ^1.0.0
-      oxc-transform-react: '>=0.152.0 <0.157.0'
+      oxc-transform-react: '>=0.152.0 <0.165.0'
       vite: ^8.0.0
     peerDependenciesMeta:
       '@rolldown/plugin-babel':
@@ -5035,7 +5038,7 @@ snapshots:
       '@astrojs/runtime': 0.1.5
       '@types/react': 19.3.4
       '@types/react-dom': 19.2.3(@types/react@19.3.4)
-      '@vitejs/plugin-react': 6.3.1(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))
+      '@vitejs/plugin-react': 6.4.0(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))
       entities: 9.0.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -5052,7 +5055,7 @@ snapshots:
       '@astrojs/react-renderer': 0.1.6(@types/react-dom@19.2.3(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))
       '@types/react': 19.3.4
       '@types/react-dom': 19.2.3(@types/react@19.3.4)
-      '@vitejs/plugin-react': 6.3.1(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))
+      '@vitejs/plugin-react': 6.4.0(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))
       astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.73.0)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -6080,6 +6083,8 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.1': {}
 
+  '@rolldown/pluginutils@1.1.2': {}
+
   '@shikijs/core@4.6.1':
     dependencies:
       '@shikijs/primitive': 4.6.1
@@ -6368,9 +6373,9 @@ snapshots:
 
   '@ungap/structured-clone@1.4.0': {}
 
-  '@vitejs/plugin-react@6.3.1(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))':
+  '@vitejs/plugin-react@6.4.0(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))':
     dependencies:
-      '@rolldown/pluginutils': 1.1.1
+      '@rolldown/pluginutils': 1.1.2
       vite: 8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1)
 
   '@vitest/browser-playwright@5.1.2(playwright@1.56.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))(vitest@5.1.2)':
